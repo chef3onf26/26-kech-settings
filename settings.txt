@@ -1,0 +1,16 @@
+MEUCIQD7KyEnbWq6POjJa6vAD4yn7CcT3oNXUmTa4YxfvSC3BgIgJyMNyRyv+GJ7KMIAlaEB9eUSs07LP5/o6ZFtkMK8X+I=
+format=1
+app=com.threeonf.downloader
+revision=1797764786
+minimum=0
+latest=0
+version=
+channel=https://whatsapp.com/channel/0029Vb9qyWhDZ4LdtEJ4sL0w
+link=
+message=
+maintenance_until=0
+maintenance=
+notice=
+ad=
+ad_url=
+disabled=
